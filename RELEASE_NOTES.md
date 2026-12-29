@@ -1,3 +1,7 @@
+## 28/12/2026 — Manutenção dos componentes do site
+
+Dependências e compatibilidade de publicação atualizadas, mantendo o catálogo e a configuração existente. Testes, build, revisão com API de QA e verificações do site, catálogo e ERP em HTTPS aprovados. [Commit implantado](https://github.com/felgoes/goesautoparts-site/commit/a284373830ff522bc12bdffcb346ce36f64cf473).
+
 ## 11/11/2026 — Biblioteca técnica
 
 - A Biblioteca tem galeria e rotas de ficha preparadas para conteúdo aprovado. Este deploy não inclui fotos nem aplicação piloto; a galeria informa que ainda não há fichas publicadas. O visualizador 3D foi removido, a cotação explícita por WhatsApp foi mantida e o ranking ficou informativo. Publicado e verificado em 11/11/2026 no commit `f37ec93b029568a3b81bb2fb1b48e23eccb202c5` pelo wrapper oficial do site.
